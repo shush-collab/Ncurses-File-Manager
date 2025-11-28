@@ -22,7 +22,7 @@ $(SRC_BUILD)/fm.o: $(SRC_DIR)/fm.c $(SRC_DIR)/fm.h
 	mkdir -p $(SRC_BUILD)
 	$(CC) $(CFLAGS) -c $< -o $@
 
-TEST_SRCS   = test/test_main.c
+TEST_SRCS   = tests/test_main.c
 TEST_BIN    = $(TEST_BUILD)/test_main
 
 test: $(TEST_BIN)
